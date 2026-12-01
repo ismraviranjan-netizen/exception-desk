@@ -1,0 +1,15 @@
+[project]
+name = "exception-desk"
+version = "0.1.0"
+description = "An AI agent that ranks supply chain control tower alerts by money at risk and proposes a fix, for a planner to approve."
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ravi Ranjan" }]
+dependencies = []
+
+[project.optional-dependencies]
+live = ["anthropic"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

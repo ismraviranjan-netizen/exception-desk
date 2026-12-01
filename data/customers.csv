@@ -1,0 +1,9 @@
+customer,late_penalty_pct,cancel_after_days
+CUST-01,0.05,5
+CUST-02,0.03,5
+CUST-03,0.05,5
+CUST-04,0.03,5
+CUST-05,0.02,3
+CUST-06,0.05,3
+CUST-07,0.02,7
+CUST-08,0.03,7
